@@ -37,6 +37,9 @@ keyz.txt
 BackupLog.txt
 
 # --- Restricted: live client and organisational data -----------------------
+# Folders named after clients are ignored in .git/info/exclude, which git never
+# publishes. Never write a client or project name in this file.
+#
 # Estate database dumps. Move these off the machine entirely.
 2026-08-10_00-19-41/
 
